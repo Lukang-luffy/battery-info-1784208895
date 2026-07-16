@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>电池产品信息 | Battery Product Information</title>
+<style>
+  :root{
+    --bg:#f5f7fa; --card:#fff; --ink:#1f2933; --muted:#66707a;
+    --accent:#0b6e4f; --line:#e4e8ec;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.6;padding:16px;
+  }
+  .container{
+    max-width:720px;margin:0 auto;background:var(--card);
+    border-radius:16px;box-shadow:0 4px 24px rgba(0,0,0,.06);overflow:hidden;
+  }
+  header{background:linear-gradient(135deg,#0b6e4f,#0b3d2e);color:#fff;padding:28px 24px}
+  header h1{font-size:22px;font-weight:700}
+  header .sub{font-size:13px;opacity:.85;margin-top:4px;letter-spacing:.3px}
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:44%;background:#fafbfc;font-weight:600}
+  th .en{display:block;font-size:11px;color:var(--muted);font-weight:400;margin-top:3px}
+  td{color:#33404a;word-break:break-word}
+  tr:last-child th,tr:last-child td{border-bottom:none}
+  .symbols{padding:18px 24px;border-top:1px solid var(--line);background:#fafbfc}
+  .symbols h2{font-size:14px;color:var(--muted);margin-bottom:10px;font-weight:600}
+  .symbols .row{display:flex;flex-wrap:wrap;gap:16px}
+  .symbols figure{margin:0}
+  .symbols img{height:110px;width:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px}
+  .symbols figcaption{font-size:11px;color:var(--muted);margin-top:6px;max-width:160px}
+  .symbol{height:130px;width:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;display:block}
+  footer{padding:16px 24px;font-size:12px;color:var(--muted);text-align:center;border-top:1px solid var(--line)}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>电池产品信息</h1>
+    <p class="sub">Battery Product Information</p>
+  </header>
+  <table>
+    <tbody>
+      <tr><th>型号<span class="en">Model</span></th><td>ABCD</td></tr>
+      <tr><th>类别<span class="en">Category</span></th><td>Rechargeable Li-ion Battery</td></tr>
+      <tr><th>注册商品名称或注册商标<span class="en">Trade Mark</span></th><td>MI</td></tr>
+      <tr><th>网页和电子邮件<span class="en">Web and Email Address</span></th><td><a href="https://www.ccjctek.com" target="_blank" rel="noopener">www.ccjctek.com</a></td></tr>
+      <tr><th>制造商<span class="en">Manufacturer</span></th><td>Shenzhen CCJC technology Co.,Ltd.</td></tr>
+      <tr><th>制造商地址<span class="en">Manufacturer address</span></th><td>No.25, Xitou Road, Xitou Community, Songgang Street, Bao'an District, Shenzhen City, Guangdong Province, China.</td></tr>
+      <tr><th>生产日期<span class="en">Manufacturer date (Month/Year)</span></th><td>See Battery Marking</td></tr>
+      <tr><th>重量<span class="en">Weight (g)</span></th><td>100</td></tr>
+      <tr><th>容量<span class="en">Capacity (mAh)</span></th><td>2000</td></tr>
+      <tr><th>化学组成<span class="en">Chemistry</span></th><td>LiXXXX</td></tr>
+      <tr><th>有害物质（除铅、镉、汞）<span class="en">The hazardous substances present in battery, other than mercury, cadmium or lead</span></th><td>/</td></tr>
+      <tr><th>可用灭火器<span class="en">Usable extinguishing agent</span></th><td>Dry powder, CO₂</td></tr>
+      <tr><th>浓度重量占比 0.1% 关键原材料<span class="en">In a concentration of more than 0.1% critical raw materials</span></th><td>Manganese</td></tr>
+      <tr><th>最短平均持续时间<span class="en">Average duration when used in specific applications</span></th><td>2 hours</td></tr>
+      <tr><th>"不可充电"标签<span class="en">Non-rechargeable Label</span></th><td>Non-Rechargeable</td></tr>
+      <tr><th>废旧电池的预防与管理<span class="en">Prevention and management of waste batteries</span></th><td>NA</td></tr>
+      <tr><th>欧盟 (EU) 2023/1542 法规标识<span class="en">(EU) 2023/1542 Regulatory symbols</span></th><td><img class="symbol" src="images/eu_symbol.png" alt="EU 2023/1542 regulatory symbol"></td></tr>
+      <tr><th>欧盟符合性声明<span class="en">EU declaration of conformity</span></th><td>印度公文.pdf</td></tr>
+    </tbody>
+  </table>
+  <section class="symbols">
+    <h2>标签图标 / Label Icon</h2>
+    <div class="row">
+      <figure>
+        <img src="images/label_icon.png" alt="label icon">
+        <figcaption>标签图标 / Label icon</figcaption>
+      </figure>
+    </div>
+  </section>
+  <footer>本页面由文档内容自动生成，可通过二维码分享访问</footer>
+</div>
+</body>
+</html>
